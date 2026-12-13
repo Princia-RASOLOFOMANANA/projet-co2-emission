@@ -6,7 +6,7 @@
 
 Application web d'analyse des émissions de CO₂ par pays, de 1750 à 2025.
 
-**Lien vers l'application :**
+**Lien vers l'application : https://co2-emissions-pays.streamlit.app/**
 
 ## Présentation
 
