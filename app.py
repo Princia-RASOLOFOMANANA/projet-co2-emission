@@ -784,7 +784,6 @@ with o6:
 # pied de page
 st.markdown("""
 <div class="pied">
-  <b>Le projet</b><br>
   Pensé et développé par Princia RASOLOFOMANANA<br>
   Réalisé avec Python, Streamlit et Plotly
 </div>
