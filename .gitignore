@@ -1,0 +1,15 @@
+# environnement virtuel
+.venv/
+venv/
+
+# fichiers créés par Python
+__pycache__/
+*.pyc
+
+# fichiers bruts d'Our World in Data, trop lourds et inutiles pour l'application
+data/owid-co2-data.csv
+data/owid-co2-codebook.csv
+
+# fichiers du système
+.DS_Store
+Thumbs.db
